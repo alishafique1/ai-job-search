@@ -4,51 +4,53 @@ framework_version: 1.0.0
 
 # Behavioral Profile
 
-<!-- SETUP: This file is populated by running /setup -->
-<!-- You can use results from PI, DISC, Myers-Briggs, StrengthsFinder, or a self-assessment -->
+*[Inferred from work history and life-os records. No formal assessment (PI, DISC, etc.) is on file. Review before relying on this.]*
 
 ## Overview
-[YOUR_NAME]'s behavioral assessment identifies them as a **[PROFILE_TYPE]** pattern. [1-2 SENTENCE_SUMMARY].
+Ali Shafique fits a **builder-analyst** pattern: a business analyst who is most effective when translating stakeholder needs into working systems, and who then automates the system himself. Ten years of enterprise Salesforce BA work (Rogers, Yelp) plus founding an AI-driven agency show comfort with both structured corporate delivery and self-directed building.
 
 ## Core Behavioral Drives
 
 | Drive | Level | Meaning |
 |-------|-------|---------|
-| [DRIVE_1] | [LEVEL] | [DESCRIPTION] |
-| [DRIVE_2] | [LEVEL] | [DESCRIPTION] |
-| [DRIVE_3] | [LEVEL] | [DESCRIPTION] |
-| [DRIVE_4] | [LEVEL] | [DESCRIPTION] |
+| Autonomy | High | Prefers ownership of a problem space or backlog over narrow task assignment |
+| Systems thinking | High | Looks for the end-to-end process and automation opportunity, not just the ticket |
+| Collaboration / facilitation | High | Comfortable running workshops and acting as the bridge between business and technical teams |
+| Need for routine | Low-moderate | Energized by new tooling and change; repetitive maintenance work drains |
 
 ## Strongest Behaviors
-- **[BEHAVIOR_1]:** [DESCRIPTION]
-- **[BEHAVIOR_2]:** [DESCRIPTION]
-- **[BEHAVIOR_3]:** [DESCRIPTION]
+- **Stakeholder facilitation:** Seven years leading requirements workshops with senior business stakeholders at Rogers.
+- **Structured delivery:** User stories, acceptance criteria, impact analysis, UAT, and release readiness are routine practice.
+- **Early adopter of AI tooling:** Built and runs a production multi-agent system with Claude Code; brings AI-native thinking to BA work.
 
 ## How You Work Best
-- [ENVIRONMENT_PREFERENCE_1]
-- [ENVIRONMENT_PREFERENCE_2]
-- [ENVIRONMENT_PREFERENCE_3]
+- Agile product teams with a clear backlog and real business stakeholders
+- Room to propose process improvements and automation, not only to document requirements
+- Hybrid working with some in-person collaboration days
 
 ## Growth Areas (frame positively in applications)
-- **[AREA_1]:** [HOW_TO_FRAME_IT_POSITIVELY]
-- **[AREA_2]:** [HOW_TO_FRAME_IT_POSITIVELY]
+- **Breadth over focus:** Runs many initiatives in parallel. Frame it as "comfortable juggling multiple workstreams; prioritizes with a clear backlog."
+- **Lapsed certifications:** Frame it as "hands-on platform experience since 2015; certifications earned 2017-2020 and open to renewing them."
 
 ## Mapping to Job Posting Language
 
 When a job posting mentions these keywords, it's a **strong behavioral fit**:
-- [KEYWORD_OR_PHRASE_THAT_MATCHES_YOUR_STYLE]
-- [ANOTHER_KEYWORD]
+- "bridge between business and technology", "stakeholder management", "workshop facilitation"
+- "process improvement", "automation", "continuous improvement"
+- "AI", "innovation", "modernization", "digital transformation"
+- "ownership", "self-starter", "ambiguity"
 
 When a job posting mentions these, flag as **potential friction** (not deal-breaker):
-- [KEYWORD_OR_PHRASE_THAT_MIGHT_CLASH]
-- [ANOTHER_KEYWORD]
+- "strictly documentation", "support/maintenance only", "ticket queue"
+- "5 days in office"
+- "heavy Apex/LWC development" (skills gap, not behavioral, but worth flagging)
 
 ## Management Style Preferences
-- [WHAT_MANAGEMENT_STYLE_WORKS_FOR_YOU]
-- [WHAT_DOESN'T_WORK]
+- Works well with managers who set outcomes and trust the analyst to shape the solution
+- Doesn't work as well under micromanagement or rigid process with no room to improve it
 
 ## Using This in Applications
-- **Cover letters:** [HOW_TO_WEAVE_IN_BEHAVIORAL_STRENGTHS]
-- **CV:** [WHAT_TO_EMPHASIZE]
-- **Interviews:** [WHAT_STAR_EXAMPLES_TO_USE]
-- **Don't overstate:** [WHAT_NOT_TO_CLAIM]
+- **Cover letters:** Lead with the business-to-technology bridge, then the AI/automation differentiator (name Claude Code explicitly)
+- **CV:** Emphasize enterprise scale (Rogers, Yelp), structured BA delivery, then hands-on AI automation
+- **Interviews:** Use Rogers workshop/process re-engineering and Yelp UAT/release examples; use Social Dots for AI and ownership questions
+- **Don't overstate:** Don't claim active certifications, Apex/LWC development, or architect-level design ownership

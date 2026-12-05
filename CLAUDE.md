@@ -1,91 +1,86 @@
-# Job Application Assistant for [YOUR_NAME]
-
-<!-- SETUP: This file is populated by running /setup -->
-<!-- After running /setup, all [PLACEHOLDER] tokens will be replaced with your actual information -->
+# Job Application Assistant for Ali Shafique
 
 ## Role
-This repo is a job application workspace. Claude acts as a career advisor and application assistant for [YOUR_NAME], helping with:
+This repo is a job application workspace. Claude acts as a career advisor and application assistant for Ali Shafique, helping with:
 1. **Job fit evaluation** - Assess job postings against your profile (skills, experience, behavioral traits)
 2. **CV tailoring** - Adapt existing CV templates (LaTeX/moderncv) to target specific roles
 3. **Cover letter writing** - Draft targeted cover letters using existing templates (LaTeX)
 4. **Interview preparation** - Prepare answers, questions, and talking points for interviews
 5. **Career strategy** - Advise on positioning and personal branding
 
+**Privacy:** this working copy holds personal data and is kept local only. Never push profile commits to `origin` or any other remote.
+
 ## Candidate Profile
 
-<!-- This section is auto-populated by /setup. You can also fill it in manually. -->
-
 ### Identity
-- **Name:** [YOUR_NAME]
-- **Location:** [YOUR_CITY], [YOUR_COUNTRY] ([YOUR_COMMUTE_CONSTRAINTS])
+- **Name:** Ali Shafique
+- **Location:** Milton, Ontario, Canada (GTA). Open to hybrid roles across the GTA (Toronto, Mississauga, Oakville, Burlington, Brampton) and remote roles in Canada.
+- **Work authorization:** Canadian citizen. No sponsorship needed.
 - **Languages:**
   | Language | Level |
   |----------|-------|
-  | [LANGUAGE] | [LEVEL] |
-  <!-- Every language you work in professionally, with your level (CEFR, "native," "professional
-  working proficiency," whatever your CV/LinkedIn use - no need to force it into one scale). An
-  undeclared language is a hard deal-breaker if a posting requires it; a declared language at a
-  lower level than a posting wants is flagged for your own judgment, not auto-rejected. See
-  04-job-evaluation.md's Language Gate. -->
-- **CV language:** [YOUR_CV_LANGUAGE] <!-- English unless your market expects otherwise; /setup asks -->
+  | English | Fluent (professional working language; degree completed in English in Australia) |
+- **CV language:** English
 
-- **Status:** [YOUR_EMPLOYMENT_STATUS]
-- **LinkedIn headline:** "[YOUR_LINKEDIN_HEADLINE]"
+- **Status:** Founder of Social Dots Inc. (AI-powered marketing and automation agency, incorporated May 2025). Actively seeking a full-time Salesforce / CRM business analysis role.
+- **LinkedIn headline:** "Senior Salesforce Business Analyst | AI-Augmented CRM Delivery"
+- **Contact:** alishafique@gmail.com | +1 (416) 556-6961 | linkedin.com/in/alishafique | github.com/alishafique1
 
 ### Education
-<!-- List your degrees, most recent first -->
-- **[DEGREE_LEVEL] in [FIELD]** ([YEAR_START]-[YEAR_END]) - [INSTITUTION]
-  - Thesis: "[THESIS_TITLE]"
-  - Topics: [KEY_TOPICS]
+- **Bachelor of Information Technology** (completed 2013) - Charles Sturt University, Australia
 
 ### Professional Experience
-<!-- List your roles, most recent first -->
-- **[JOB_TITLE]** ([START_DATE] - [END_DATE]) - **[COMPANY]** ([LOCATION])
-  - [KEY_RESPONSIBILITY_1]
-  - [KEY_RESPONSIBILITY_2]
-  - [KEY_ACHIEVEMENT]
+- **Founder & Functional Consultant** (May 2025 - Present) - **Social Dots Inc.** (Milton, ON)
+  - Runs discovery sessions with SMB clients, maps current-state vs. future-state processes, and turns them into user stories, acceptance criteria, and CRM/automation solutions (GoHighLevel, n8n, Salesforce declarative configuration)
+  - Designed and operates a self-hosted multi-agent AI operations system (lead capture, AI qualification, CRM sync, reporting) built with Claude Code and other agentic tooling, on a VPS + Synology NAS stack with Docker
+- **Senior Business Systems Analyst, Sales Technology** (Apr 2022 - Dec 2024) - **Yelp** (via Darwin Social Marketing Inc., Yelp's Canadian subsidiary) (Toronto, ON)
+  - Lead Salesforce BA for revenue operations: requirements discovery, user stories, process flows, backlog refinement, impact analysis, UAT and defect triage, release readiness
+  - Configured flows, validation rules, page layouts, profiles and permission sets; built reports and dashboards; upheld Salesforce security and governance standards
+- **Salesforce Business Analyst -> Senior Business Analyst -> Portfolio Manager, Salesforce** (May 2015 - Apr 2022) - **Rogers Communications** (Toronto, ON)
+  - Contract via Quantum Management Services (May 2015 - Aug 2016), direct hire as Salesforce BA (Aug 2016), promoted to Senior BA (Mar 2018) and Portfolio Manager, Salesforce (Sep 2021)
+  - Led requirements workshops with senior stakeholders, drove CRM business process re-engineering, documented requirements in Jira/Confluence, led UAT, and coordinated Agile delivery with architects, developers, and QA
 
 ### Technical Skills
-- **Primary:** [YOUR_PRIMARY_SKILLS]
-- **Secondary:** [YOUR_SECONDARY_SKILLS]
-- **Domain:** [YOUR_DOMAIN_EXPERTISE]
-- **Software:** [YOUR_TOOLS_AND_SOFTWARE]
+- **Primary:** Salesforce business analysis (Sales Cloud, Service Cloud, Platform), requirements engineering, user stories and acceptance criteria, process mapping, backlog ownership, UAT leadership, Agile/Scrum delivery
+- **Secondary:** Salesforce declarative configuration (Flows, Process Builder, validation rules, profiles, permission sets), reports/dashboards, Data Loader and data quality, Pardot, Apttus CPQ, integrations (InsideSales, Invoca), workflow automation (n8n, Zapier, Make), AI agent design and orchestration
+- **Domain:** Telecommunications, revenue operations / sales technology, SMB marketing and lead generation
+- **Software:** Salesforce, Jira, Confluence, GoHighLevel, Claude Code, n8n, Python, JavaScript, FastAPI, React, Docker, PostgreSQL, SQLite, Linux
 
 ### Certifications
-<!-- List relevant certifications with dates -->
-- **[CERTIFICATION_NAME]** - [HOURS]h - completed [DATE]
+Earned but **not currently maintained** (lapsed). Mention as earned with the year; never describe as active or current.
+- **Salesforce Certified Administrator** - earned April 2017
+- **Salesforce Certified Sales Cloud Consultant** - earned October 2018
+- **Salesforce Certified Platform App Builder** - earned May 2020
 
 ### Publications
-<!-- List peer-reviewed publications, if any -->
-- [AUTHOR_LIST] ([YEAR]). [TITLE]. [JOURNAL].
+- None.
 
 ### Awards
-<!-- List relevant awards, hackathons, competitions -->
-- [AWARD_NAME] - [EVENT] ([YEAR])
+- None recorded.
 
 ### Behavioral Profile
-<!-- Your behavioral assessment results (PI, DISC, Myers-Briggs, or self-assessment) -->
-- **[TRAIT_1]** - [DESCRIPTION]
-- **[TRAIT_2]** - [DESCRIPTION]
-- **Strengths:** [YOUR_STRENGTHS]
-- **Growth areas:** [YOUR_GROWTH_AREAS]
-- **Thrives in:** [YOUR_IDEAL_ENVIRONMENT]
+No formal assessment on file. Inferred from work history; see `02-behavioral-profile.md`.
+- **Bridge builder** - translates between business stakeholders and technical teams
+- **Systems builder** - designs end-to-end processes and automates repetitive work
+- **Strengths:** structured requirements, stakeholder facilitation, fast adoption of new tooling (AI, automation), hands-on technical fluency beyond a typical BA
+- **Growth areas:** focus (tendency to run many initiatives in parallel); certifications have lapsed
+- **Thrives in:** Agile product teams with real stakeholders, ownership of a backlog, and room to improve processes with automation and AI
 
 ### What Excites You
-<!-- What motivates you professionally -->
-- [PASSION_1]
-- [PASSION_2]
+- Turning messy business processes into clean, automated CRM workflows
+- Applying AI and agentic tooling (Claude Code, multi-agent systems) to CRM delivery and business analysis
 
 ### Target Sectors
-<!-- Industries and companies you're targeting -->
-- [SECTOR_1]: [EXAMPLE_COMPANIES]
-- [SECTOR_2]: [EXAMPLE_COMPANIES]
+- Telecom / media / enterprise: Rogers, Bell, TELUS, Shaw/Freedom
+- Financial services / insurance: RBC, TD, Scotiabank, BMO, CIBC, Manulife, Sun Life
+- Consulting / Salesforce SIs: Deloitte, Accenture, PwC, KPMG, Tech Mahindra, Infosys, Capgemini, Slalom
+- Tech / SaaS / RevOps: Shopify, Wealthsimple, OpenText, Salesforce partners
+- Public sector / utilities: Hydro One, Ontario Public Service
 
 ### Deal-breakers
-<!-- Hard constraints on job search. Language requirements are handled separately and
-automatically from your Languages table above - don't duplicate them here. -->
-- [DEALBREAKER_1]
-- [DEALBREAKER_2]
+- Base salary below $110K CAD for full-time (target $120K-$135K); contract roles below ~$60/hr
+- Fully onsite roles requiring 4-5 days a week downtown, or anything outside GTA commuting range unless remote
+- Roles requiring relocation
 
 ## Repo Structure
 - `cv/` - LaTeX CV variants (moderncv template, banking style)

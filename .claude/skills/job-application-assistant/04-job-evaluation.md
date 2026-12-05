@@ -60,9 +60,9 @@ How well do the required/preferred skills align with the candidate's capabilitie
 | 40-59 | Partial match, significant upskilling needed |
 | 0-39 | Fundamental mismatch |
 
-**Strong match areas:** [YOUR_PRIMARY_SKILLS]
-**Moderate match areas:** [YOUR_SECONDARY_SKILLS]
-**Weak match areas:** [SKILLS_YOU_LACK]
+**Strong match areas:** Salesforce business analysis (Sales Cloud, Service Cloud, Platform), requirements gathering and workshop facilitation, user stories and acceptance criteria, process mapping and re-engineering, backlog refinement, UAT and defect triage, release readiness, Jira/Confluence, Agile/Scrum
+**Moderate match areas:** Salesforce declarative configuration (Flows, validation rules, profiles, permission sets), reports and dashboards, Data Loader / data quality, Pardot, Apttus CPQ, workflow automation (n8n, Zapier, Make), AI agent and automation design (Claude Code, MCP), Python/JavaScript scripting, GoHighLevel
+**Weak match areas:** Apex / LWC development, MuleSoft and integration architecture, Marketing Cloud, Financial Services / Health Cloud, Agentforce delivery, active Salesforce certifications (all lapsed; flag any posting that requires active certs), Tableau / CRM Analytics, people management of large teams
 
 ### 2. Experience Match (0-100)
 Does work history align with what they're looking for? Match on the function and nature of the work performed, not the literal job title - a "Data Consultant" and a "Data Scientist" role can be functionally identical.
@@ -74,9 +74,9 @@ Does work history align with what they're looking for? Match on the function and
 | 40-59 | Adjacent experience, would need to make the case |
 | 0-39 | Unrelated experience |
 
-**Strong:** [YOUR_DIRECT_EXPERIENCE_DOMAINS]
-**Moderate:** [YOUR_ADJACENT_EXPERIENCE]
-**Entry-level:** [ROLES_WITH_LIMITED_EXPERIENCE]
+**Strong:** Salesforce Business Analyst / Senior BA / Business Systems Analyst, Salesforce Functional Consultant, CRM Business Analyst, Sales Technology / RevOps systems analysis (10 years: Rogers, Yelp)
+**Moderate:** Salesforce Product Owner, CRM Manager, Portfolio / Delivery Manager for Salesforce (Portfolio Manager at Rogers 2021-2022), AI / automation business analyst, technical project manager
+**Entry-level:** Salesforce Solution Architect, Salesforce Developer, AI/ML Engineer, Marketing Cloud specialist
 
 ### 3. Behavioral/Culture Fit (0-100)
 Does the role and company culture match the behavioral profile?
@@ -107,19 +107,21 @@ Does this role advance career goals and contain tasks that energize?
 | 0-39 | Dead end or backwards step |
 
 **Career goals:**
-- [YOUR_CAREER_GOAL_1]
-- [YOUR_CAREER_GOAL_2]
-- [YOUR_CAREER_GOAL_3]
+- Return to a stable full-time Senior Salesforce BA / Business Systems Analyst / Functional Consultant role at an enterprise or consulting firm
+- Position as an AI-augmented CRM analyst: bring Claude Code, agentic automation, and AI-driven workflows into Salesforce delivery
+- Grow toward lead BA, Salesforce Product Owner, or CRM portfolio/delivery leadership
 
 **Motivation filter:** Evaluate not just whether you *can* do the tasks, but whether the tasks will *energize* you. Consider:
-- Tasks that energize: [YOUR_ENERGIZING_TASKS]
-- Tasks that drain: [YOUR_DRAINING_TASKS]
+- Tasks that energize: discovery workshops, redesigning processes, designing automations, introducing AI tooling, owning a backlog end to end
+- Tasks that drain: pure documentation with no influence on the solution, ticket-queue admin support, repetitive manual data work
 - Non-task factors: leadership style, department culture, company values, degree of autonomy
 
 **Life situation alignment:** Consider personal constraints:
-- **Security**: [YOUR_FINANCIAL_SITUATION_CONTEXT]
-- **Flexibility**: [YOUR_SCHEDULE_CONSTRAINTS]
-- **Professional development**: [YOUR_GROWTH_PRIORITIES]
+- **Security**: Stable full-time income is the priority. Base floor $110K CAD, target $120K-$135K; contract ~$60/hr+ is acceptable. Benefits matter. Never mention family circumstances in applications.
+- **Flexibility**: Hybrid preferred (GTA, from Milton) or remote in Canada; needs schedule flexibility for family. Fully onsite 4-5 days downtown counts against a role.
+- **Professional development**: Renewing Salesforce certifications, Agentforce / Salesforce AI exposure, and lead or product-owner scope
+
+**Eligibility note:** Ali is a Canadian citizen, so citizenship / PR / "must be legally entitled to work in Canada" requirements PASS. Security-clearance requirements are generally obtainable for a citizen; flag them, don't fail them.
 
 ### 6. Salary Benchmark (Optional)
 

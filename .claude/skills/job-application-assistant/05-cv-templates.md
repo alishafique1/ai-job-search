@@ -59,7 +59,7 @@ Expected output: `Output written on main_<company>_<role>.pdf (2 pages, ...)`. A
     linkcolor=blue,
     filecolor=magenta,
     urlcolor=blue,
-    pdftitle={[YOUR_NAME] - CV},
+    pdftitle={Ali Shafique - CV},
     % Keep pdfpagemode=UseNone: this block runs after moderncv's own
     % \AtEndPreamble (moderncv.cls sets pdfpagemode there), so a FullScreen
     % value here would win and open every CV in fullscreen presentation mode.
@@ -69,13 +69,13 @@ Expected output: `Output written on main_<company>_<role>.pdf (2 pages, ...)`. A
 \usepackage{import}
 
 % Personal data
-\name{[FIRST_NAME]}{[LAST_NAME]}
+\name{Ali}{Shafique}
 % If you have no address to list, DELETE this whole line. \address{}{}{} fails
 % with "There's no line here to end" on every moderncv version.
-\address{[YOUR_ADDRESS]}{}{}
-\phone[mobile]{[YOUR_PHONE]}
-\email{[YOUR_EMAIL]}
-\extrainfo{\href{[YOUR_LINKEDIN_URL]}{LinkedIn}, \href{[YOUR_GITHUB_URL]}{GitHub}}
+\address{Milton, ON, Canada (GTA)}{}{}
+\phone[mobile]{+1 (416) 556-6961}
+\email{alishafique@gmail.com}
+\extrainfo{\href{https://www.linkedin.com/in/alishafique}{linkedin.com/in/alishafique}, \href{https://github.com/alishafique1}{github.com/alishafique1}}
 
 \begin{document}
 \makecvtitle
@@ -137,11 +137,23 @@ When the role sits outside your home domain, **lead with the domain-transfer arg
 **Create 2-3 profile statement templates for your main role types:**
 
 <!-- SETUP: These are populated based on your background -->
-**For [YOUR_PRIMARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_1]
+**For Senior Salesforce Business Analyst / Business Systems Analyst roles (enterprise, in-house):**
+> Senior Salesforce Business Analyst with 10 years of enterprise CRM delivery at Rogers Communications and Yelp. Leads requirements workshops with senior stakeholders, turns complex business needs into user stories, acceptance criteria, and scalable Salesforce solutions, and carries delivery through impact analysis, UAT, and release readiness in Agile teams. Adds a hands-on automation edge: designs and runs AI-driven workflows with Claude Code and n8n, and brings that systematic, automation-first approach to CRM process improvement.
 
-**For [YOUR_SECONDARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_2]
+**For Salesforce Functional Consultant roles (consulting firms / SIs):**
+> Salesforce Functional Consultant with 10 years across telecom, revenue operations, and SMB clients. Runs discovery sessions, maps current-state and future-state processes, and configures declarative Salesforce solutions (Flows, validation rules, profiles, permission sets) that teams adopt. Experienced as the bridge between client stakeholders, architects, developers, and QA, from enterprise programs at Rogers and Yelp to end-to-end delivery for clients of his own agency, Social Dots.
+
+**For CRM / RevOps systems roles:**
+> Business systems analyst specializing in Salesforce for sales and revenue operations. At Yelp, partnered with Sales, Marketing, RevOps, and Engineering to deliver CRM enhancements, dashboards, and data-integrity checks across migrations; at Rogers, re-engineered CRM workflows for sales and customer operations. Comfortable with Pardot, CPQ, Data Loader, and sales-tool integrations, and automates reporting and lead flows end to end.
+
+**For AI automation / AI solutions / technical PM roles:**
+> CRM and business analyst who builds production AI automation. Designed and operates a self-hosted multi-agent system with Claude Code (lead capture, AI qualification, CRM sync, reporting) running on Docker, with MCP integrations and n8n workflows. Pairs that with 10 years of structured enterprise delivery (requirements, backlog ownership, UAT, release) at Rogers and Yelp, so AI initiatives ship with clear requirements and measurable outcomes.
+
+**Fixed facts every CV must respect:**
+- Yelp entry: `Senior Business Systems Analyst, Sales Technology` | `Yelp (Darwin Social Marketing Inc.)` | `Apr 2022 - Dec 2024`
+- Rogers entry: `Apr 2022` end; show progression `Salesforce BA (2016) -> Senior BA (2018) -> Portfolio Manager, Salesforce (2021)`, starting `May 2015` via Quantum Management Services contract
+- Social Dots entry: `Founder \& Functional Consultant` | `May 2025 - Present`
+- Certifications: write `Salesforce Certified Administrator (earned 2017)`, and so on. Never present them as active.
 
 Statements labeled *[Used for: <company>_<role>]* were extracted from archived application drafts by `/setup` Path A. They are **phrasing references, never fact sources**: when drafting from one, every factual claim still comes from `01-candidate-profile.md` - a past tailored draft does not vouch for its own accuracy.
 

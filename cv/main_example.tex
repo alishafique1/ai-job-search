@@ -1,8 +1,7 @@
-%% Example CV - [YOUR_NAME]
+%% Master CV - Ali Shafique
 %% Comprehensive overview of all competencies, experience, and achievements.
 %% Use as a master reference when tailoring role-specific CVs.
 %%
-%% SETUP: Run /setup to populate this with your actual information.
 %% Compile with: lualatex main_example.tex
 %% (pdflatex often fails on modern MiKTeX with fontawesome5 font-expansion errors.)
 
@@ -40,7 +39,7 @@
     linkcolor=blue,
     filecolor=magenta,
     urlcolor=blue,
-    pdftitle={[YOUR_NAME] - CV},
+    pdftitle={Ali Shafique - CV},
     % Keep pdfpagemode=UseNone: this block runs after moderncv's own
     % \AtEndPreamble (moderncv.cls sets pdfpagemode there), so a FullScreen
     % value here would win and open every CV in fullscreen presentation mode.
@@ -48,15 +47,14 @@
 }}
 \usepackage[scale=0.80]{geometry}
 \usepackage{import}
+\usepackage{needspace}
 
 % personal data
-\name{[First]}{[Last]}
-% If you have no address to list, DELETE this whole line. \address{}{}{} fails
-% with "There's no line here to end" on every moderncv version.
-\address{[Your Address, City, Country]}{}{}
-\phone[mobile]{[+XX XXXXXXXXXX]}
-\email{[your.email@example.com]}
-\extrainfo{\href{[https://linkedin.com/in/your-profile]}{LinkedIn}, \href{[https://github.com/your-username]}{GitHub}}
+\name{Ali}{Shafique}
+\address{Milton, ON, Canada (GTA)}{}{}
+\phone[mobile]{+1 (416) 556-6961}
+\email{alishafique@gmail.com}
+\extrainfo{\href{https://www.linkedin.com/in/alishafique}{linkedin.com/in/alishafique}, \href{https://github.com/alishafique1}{github.com/alishafique1}}
 
 \begin{document}
 
@@ -67,7 +65,7 @@
 % ============================================================
 
 \vspace{6pt}
-\small{[Write a 3-5 line profile statement tailored to the role you're applying for. Focus on what makes you uniquely qualified. Example: "Data scientist with a PhD in [field] and X years of industry experience. Combines deep domain expertise in [domain] with strong applied machine learning and Python development skills. Experienced in developing end-to-end ML pipelines, from data ingestion to stakeholder-facing dashboards."]}
+\small{Senior Salesforce Business Analyst with 10 years of enterprise CRM delivery at Rogers Communications and Yelp. Leads requirements workshops with senior stakeholders, translates complex business needs into user stories, acceptance criteria, and scalable Salesforce solutions, and carries delivery through impact analysis, UAT, and release readiness in Agile teams. Adds a hands-on automation edge: designs and operates AI-driven workflows built with Claude Code and n8n, and brings that systematic, automation-first approach to CRM process improvement.}
 
 % ============================================================
 %     CORE COMPETENCIES
@@ -77,15 +75,15 @@
 \vspace{1pt}
 \begin{itemize}
 
-\item \textbf{[Skill Category 1]}: [Specific skills, frameworks, tools. Be concrete.]
+\item \textbf{Salesforce Business Analysis}: Requirements discovery and workshop facilitation, user stories and acceptance criteria, functional specifications, current-state vs. future-state process mapping, impact analysis across Sales Cloud, Service Cloud, and Platform.
 
-\item \textbf{[Skill Category 2]}: [Specific skills, frameworks, tools.]
+\item \textbf{Agile Delivery \& Quality}: Backlog ownership and refinement, sprint planning, UAT planning and execution, defect triage, release readiness, post-deployment validation and data-integrity checks (Jira, Confluence).
 
-\item \textbf{[Skill Category 3]}: [Specific skills, frameworks, tools.]
+\item \textbf{Salesforce Configuration}: Flows, Process Builder, validation rules, page layouts, profiles, permission sets and permission set groups, reports and dashboards, Data Loader; Pardot, Apttus CPQ, and sales-tool integrations (InsideSales, Invoca).
 
-\item \textbf{[Skill Category 4]}: [Domain expertise, methods, approaches.]
+\item \textbf{AI \& Workflow Automation}: Multi-agent AI systems built with Claude Code, MCP server integration, prompt engineering, n8n, Zapier, Make.com, GoHighLevel, Playwright browser automation.
 
-\item \textbf{[Skill Category 5]}: [Tools, platforms, software.]
+\item \textbf{Technical Fluency}: Python, JavaScript, FastAPI, React, REST APIs and webhooks, PostgreSQL, SQLite, Docker, Linux server administration.
 
 \end{itemize}
 
@@ -98,31 +96,40 @@
 \begin{itemize}
 
 % --- Most Recent Role ---
-\item{\cventry{[YYYY-Present]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\item{\cventry{May 2025 - Present}{Founder \& Functional Consultant}{Social Dots Inc.}{Milton, ON}{}{\vspace{1pt}
+AI-powered marketing and automation agency for local service businesses.
 \begin{itemize}
-    \item {[Achievement or responsibility 1 - be specific, use numbers where possible]}
-    \item {[Achievement or responsibility 2]}
-    \item {[Achievement or responsibility 3]}
-    \item {[Achievement or responsibility 4]}
+    \item Run discovery sessions with SMB clients to analyze current-state processes and define future-state workflows across sales, marketing, and operations.
+    \item Translate client needs into user stories, acceptance criteria, and functional specifications; configure CRM and automation solutions in GoHighLevel, n8n, and Salesforce.
+    \item Designed and operate a self-hosted multi-agent AI operations system, built with Claude Code, that automates lead capture, AI qualification, CRM sync, client reporting, and revenue tracking.
+    \item Integrated MCP servers (Firecrawl, Tavily, Google Workspace, Composio) into production workflows; manage Docker deployments, CI/CD, and health monitoring on a VPS and NAS stack.
 \end{itemize}}}
 
 \vspace{3pt}
 
 % --- Previous Role ---
-\item{\cventry{[YYYY-YYYY]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\needspace{5\baselineskip}
+\item{\cventry{Apr 2022 - Dec 2024}{Senior Business Systems Analyst, Sales Technology}{Yelp (Darwin Social Marketing Inc.)}{Toronto, ON}{}{\vspace{1pt}
 \begin{itemize}
-    \item {[Achievement or responsibility 1]}
-    \item {[Achievement or responsibility 2]}
-    \item {[Achievement or responsibility 3]}
+    \item Lead Salesforce business analyst for revenue operations, partnering with Product Owners, Marketing, Sales, RevOps, and Engineering to deliver scalable CRM solutions.
+    \item Led requirements discovery and translated business needs into user stories, acceptance criteria, process flows, and functional specifications; owned backlog refinement for Agile/Scrum delivery.
+    \item Performed impact analysis across Salesforce processes, automations, data, and configuration before implementation.
+    \item Defined functional test scenarios, supported UAT, managed defect triage with QA, and supported release readiness, post-deployment validation, and data-integrity checks across enhancements and migrations.
+    \item Configured flows, validation rules, page layouts, profiles, and permission sets; built reports and dashboards for operational visibility while upholding Salesforce security and governance standards.
 \end{itemize}}}
 
 \vspace{3pt}
 
 % --- Earlier Role ---
-\item{\cventry{[YYYY-YYYY]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\needspace{5\baselineskip}
+\item{\cventry{May 2015 - Apr 2022}{Salesforce BA $\rightarrow$ Senior BA $\rightarrow$ Portfolio Manager, Salesforce}{Rogers Communications}{Toronto, ON}{}{\vspace{1pt}
+Contract via Quantum Management Services (2015-2016); direct hire as Salesforce Business Analyst (2016); promoted to Senior Business Analyst, Salesforce (2018) and Portfolio Manager, Salesforce (2021).
 \begin{itemize}
-    \item {[Achievement or responsibility 1]}
-    \item {[Achievement or responsibility 2]}
+    \item Led requirements-gathering workshops with senior business stakeholders to define future-state processes and scalable Salesforce solutions for Sales, Marketing, and customer operations.
+    \item Drove CRM business process re-engineering by identifying process gaps, redundancies, and automation opportunities.
+    \item Documented requirements, functional specifications, user stories, acceptance criteria, and process maps in Jira and Confluence; partnered with solution architects on feasible, compliant designs.
+    \item Owned backlog prioritization, sprint planning, and delivery coordination; led UAT planning and execution, defect management, and release readiness.
+    \item Worked across Pardot, Apttus CPQ, Process Builder, Flows, Data Loader, and integrations with InsideSales.com and Invoca.
 \end{itemize}}}
 
 \end{itemize}
@@ -135,16 +142,18 @@
 \vspace{1pt}
 \begin{itemize}
 
-\item{\cventry{[YYYY-YYYY]}{[Degree] in [Field]}{[Institution]}{[City, Country]}{}{\vspace{1pt}
-Thesis: ``[Thesis Title].'' [Brief description of research focus.]
-}}
+\item{\cventry{2013}{Bachelor of Information Technology}{Charles Sturt University}{Australia}{}{}}
 
-\vspace{3pt}
+\end{itemize}
 
-\item{\cventry{[YYYY-YYYY]}{[Degree] in [Field]}{[Institution]}{[City, Country]}{}{\vspace{1pt}
-[Brief description or key topics.]
-}}
+% ============================================================
+%     CERTIFICATIONS
+% ============================================================
 
+\section{Certifications}
+\vspace{1pt}
+\begin{itemize}
+\item {Salesforce Certified Administrator (earned 2017); Salesforce Certified Sales Cloud Consultant (earned 2018); Salesforce Certified Platform App Builder (earned 2020).}
 \end{itemize}
 
 % ============================================================
@@ -154,27 +163,7 @@ Thesis: ``[Thesis Title].'' [Brief description of research focus.]
 \section{Languages}
 \vspace{1pt}
 \begin{itemize}
-\item {[Language 1] (native), [Language 2] (fluent), [Language 3] (intermediate).}
-\end{itemize}
-
-% ============================================================
-%     PUBLICATIONS (optional)
-% ============================================================
-
-\section{Publications}
-\vspace{1pt}
-\begin{itemize}
-\item {[Author(s)] ([Year]). [Title]. [Journal/Conference]. \href{[DOI_URL]}{DOI link}}
-\end{itemize}
-
-% ============================================================
-%     HONORS AND AWARDS (optional)
-% ============================================================
-
-\section{Honors and Awards}
-\vspace{1pt}
-\begin{itemize}
-\item{\textbf{[Award Name]} -- [Event/Organization] ([Year]).}
+\item {English (fluent).}
 \end{itemize}
 
 % ============================================================
